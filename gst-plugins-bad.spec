@@ -56,7 +56,7 @@
 Summary:	GStreamer Streaming-media framework plug-ins
 Name:		gst-plugins-bad
 Version:	1.28.9
-Release:	1
+Release:	2
 License:	LGPLv2+ and GPLv2+
 Group:		Sound
 Url:		https://gstreamer.freedesktop.org/
@@ -223,6 +223,7 @@ Summary:	GStreamer bad plug-ins
 Group:		System/Libraries
 Obsoletes:	%{libbadvideo} < %{EVRD}
 Obsoletes:	%{bname}-musepack < %{EVRD}
+Obsoletes:	%{_lib}gstreamer-vaapi1.0_0
 Suggests:	%{bname}-plugins-bad-webrtc = %{EVRD}
 
 %description -n %{bname}-plugins-bad
